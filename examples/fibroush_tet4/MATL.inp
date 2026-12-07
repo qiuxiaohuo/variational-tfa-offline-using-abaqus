@@ -1,0 +1,14 @@
+*Material, name=PHASE_A
+*Elastic
+4.00000000E+03, 3.50000000E-01
+*Material, name=PHASE_B
+*Elastic, type=ENGINEERING CONSTANTS
+2.30000000E+05, 1.50000000E+04, 1.50000000E+04, 2.20000000E-01, 2.20000000E-01, 2.50000000E-01, 2.90000000E+04, 2.90000000E+04
+6.00000000E+03
+*Orientation, name=ROTATED, system=RECTANGULAR
+0., 0., 1., 1., 0., 0.
+1, 0.
+*Solid Section, elset=PHASE_101, material=PHASE_A
+,
+*Solid Section, elset=PHASE_102, material=PHASE_B, orientation=ROTATED
+,

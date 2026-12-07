@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the accompanying manuscript below."
+title: "Offline Influence-Tensor Workflow for Variational TFA (Abaqus)"
+type: software
+license: MIT
+authors:
+  - family-names: Qiu
+    given-names: Junsong
+    affiliation: "School of Mechanics and Engineering Science, Peking University"
+  - family-names: Yuan
+    given-names: Zifeng
+    affiliation: "School of Mechanics and Engineering Science, Peking University"
+    email: yuanzifeng@pku.edu.cn
+preferred-citation:
+  type: unpublished
+  title: "A Mixed Variational Principle for Influence-Tensor Correction in Reduced-Order Homogenization"
+  authors:
+    - family-names: Qiu
+      given-names: Junsong
+      affiliation: "School of Mechanics and Engineering Science, Peking University"
+    - family-names: Yuan
+      given-names: Zifeng
+      affiliation: "School of Mechanics and Engineering Science, Peking University"
+  year: 2026
+  notes: "Manuscript submitted for publication"

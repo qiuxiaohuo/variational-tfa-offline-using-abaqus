@@ -1,0 +1,10 @@
+*Material, name=PHASE_A
+*Elastic
+4000., .35
+*Material, name=PHASE_B
+*Elastic
+0.004, 0.35
+*Solid Section, elset=PHASE_101, material=PHASE_A
+,
+*Solid Section, elset=PHASE_102, material=PHASE_B
+,

@@ -1,0 +1,6 @@
+{
+  "partitions": {"101": 4, "102": 1},
+  "epsilon_tol": 1e-10,
+  "eta_cut": 1.0,
+  "random_seed": 10086
+}

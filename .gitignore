@@ -1,0 +1,37 @@
+# OS metadata
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated workflow outputs and Abaqus scratch files
+release/
+work/
+offline/
+examples/*/homo/
+examples/*/infl/
+examples/*/e_gpt.csv
+examples/*/ptn_idx.csv
+examples/*/pbc.inp
+*.odb
+*.sta
+*.dat
+!examples/*/infl.dat
+!examples/*/proj.dat
+*.msg
+*.com
+*.prt
+*.sim
+*.log
+*.lck
+*.stt
+*.mdl
+*.ipm
+*.abq
+*.pac
+*.sel
+*.res
+*.023
